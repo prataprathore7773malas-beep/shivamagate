@@ -424,11 +424,19 @@ p { margin: 0 0 1em; }
   .about-stats { padding: 18px 0 20px; }
 }
 @media (max-width: 620px) {
-  .cat-grid, .product-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .card-body { padding: 11px 11px 13px; }
-  .card-body h3 { font-size: .9rem; margin: 4px 0 8px; }
-  .price { font-size: .88rem; }
-  .btn-mini { padding: 6px 12px; font-size: .75rem; }
+  /* one full-width card per row on phones: collections, category pages,
+     product listings and featured pieces all use these two grids */
+  .cat-grid, .product-grid { grid-template-columns: 1fr; gap: 18px; }
+  .cat-card img, .cat-card .img-ph { aspect-ratio: 4 / 3; }
+  .cat-card-body { padding: 16px 18px 18px; }
+  .cat-card-body h3 { font-size: 1.15rem; }
+  .cat-card-body span { font-size: .82rem; }
+  .card-media img, .card-media .img-ph { aspect-ratio: 4 / 3; }
+  .card-body { padding: 15px 16px 17px; }
+  .card-body h3 { font-size: 1.05rem; margin: 6px 0 10px; }
+  .card-cat { font-size: .72rem; }
+  .price { font-size: .98rem; }
+  .btn-mini { padding: 8px 16px; font-size: .82rem; }
   .section-head { margin-bottom: 22px; }
   .footer-grid { grid-template-columns: 1fr; gap: 26px; }
   .hero { padding-top: 40px; padding-bottom: 44px; }
