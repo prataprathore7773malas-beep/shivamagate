@@ -1,1 +1,3 @@
-VXNlci1hZ2VudDogKgpBbGxvdzogLwpTaXRlbWFwOiBodHRwczovL3NoaXZhbWFnYXRlLnBhZ2VzLmRldi9zaXRlbWFwLnhtbAo=
+User-agent: *
+Allow: /
+Sitemap: https://shivamagate.pages.dev/sitemap.xml

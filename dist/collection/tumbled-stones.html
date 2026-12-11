@@ -1,1 +1,350 @@
-PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIj4KPHRpdGxlPlR1bWJsZWQgU3RvbmVzIOKAlCBTaGl2YW0gQ3J5c3RhbCBBZ2F0ZTwvdGl0bGU+CjxtZXRhIG5hbWU9ImRlc2NyaXB0aW9uIiBjb250ZW50PSJIZWFsaW5nLCB3b3JyeSBhbmQgZGVjb3JhdGl2ZSB0dW1ibGVkIHN0b25lcy4gQnV5IHR1bWJsZWQgc3RvbmVzIHdob2xlc2FsZSBmcm9tIFNoaXZhbSBDcnlzdGFsIEFnYXRlLCBLaGFtYmhhdC4iPgo8bGluayByZWw9InByZWNvbm5lY3QiIGhyZWY9Imh0dHBzOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20iPgo8bGluayByZWw9InByZWNvbm5lY3QiIGhyZWY9Imh0dHBzOi8vZm9udHMuZ3N0YXRpYy5jb20iIGNyb3Nzb3JpZ2luPgo8bGluayBocmVmPSJodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI/ZmFtaWx5PUNvcm1vcmFudCtHYXJhbW9uZDp3Z2h0QDQwMDs2MDAmZmFtaWx5PUludGVyOndnaHRANDAwOzUwMDs2MDAmZGlzcGxheT1zd2FwIiByZWw9InN0eWxlc2hlZXQiPgo8bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9Ii9zdHlsZXMuY3NzIj4KPGxpbmsgcmVsPSJpY29uIiBocmVmPSIvZmF2aWNvbi5zdmciIHR5cGU9ImltYWdlL3N2Zyt4bWwiPgo8c2NyaXB0IHR5cGU9ImFwcGxpY2F0aW9uL2xkK2pzb24iPnsiQGNvbnRleHQiOiJodHRwczovL3NjaGVtYS5vcmciLCJAdHlwZSI6IkNvbGxlY3Rpb25QYWdlIiwibmFtZSI6IlR1bWJsZWQgU3RvbmVzIiwiZGVzY3JpcHRpb24iOiJIZWFsaW5nLCB3b3JyeSBhbmQgZGVjb3JhdGl2ZSB0dW1ibGVkIHN0b25lcy4iLCJ1cmwiOiJodHRwczovL3NoaXZhbWFnYXRlLnBhZ2VzLmRldi9jb2xsZWN0aW9uL3R1bWJsZWQtc3RvbmVzLmh0bWwifTwvc2NyaXB0Pgo8L2hlYWQ+Cjxib2R5Pgo8aGVhZGVyIGNsYXNzPSJzaXRlLWhlYWRlciI+CiAgPGRpdiBjbGFzcz0id3JhcCBoZWFkZXItaW5uZXIiPgogICAgPGEgY2xhc3M9ImJyYW5kIiBocmVmPSIvIj4KICAgICAgPHNwYW4gY2xhc3M9ImJyYW5kLW1hcmsiPlNDPC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0iYnJhbmQtdGV4dCI+PHN0cm9uZz5TaGl2YW0gQ3J5c3RhbCBBZ2F0ZTwvc3Ryb25nPjxzbWFsbD5LaGFtYmhhdCDCtyBHdWphcmF0PC9zbWFsbD48L3NwYW4+CiAgICA8L2E+CiAgICA8bmF2IGNsYXNzPSJuYXYiIGlkPSJuYXYiPgogICAgICA8YSBocmVmPSIvI3Nob3AiPlNob3A8L2E+CiAgICAgIDxhIGhyZWY9Ii8jY29sbGVjdGlvbnMiPkNvbGxlY3Rpb25zPC9hPgogICAgICA8YSBocmVmPSIvYWJvdXQuaHRtbCI+QWJvdXQ8L2E+CiAgICAgIDxhIGhyZWY9Ii8jcmV2aWV3cyI+UmV2aWV3czwvYT4KICAgICAgPGEgaHJlZj0iLyNmYXEiPkZBUTwvYT4KICAgICAgPGEgaHJlZj0iLyNjb250YWN0Ij5Db250YWN0PC9hPgogICAgPC9uYXY+CiAgICA8ZGl2IGNsYXNzPSJoZWFkZXItYWN0aW9ucyI+CiAgICAgIDxidXR0b24gY2xhc3M9Imljb24tYnRuIiBpZD0iY2FydEJ0biIgYXJpYS1sYWJlbD0iT3BlbiBjYXJ0Ij4KICAgICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjYiPjxwYXRoIGQ9Ik02IDZoMTVsLTEuNSA5aC0xMnoiLz48Y2lyY2xlIGN4PSI5IiBjeT0iMjAiIHI9IjEuNCIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iMjAiIHI9IjEuNCIvPjxwYXRoIGQ9Ik02IDZMNSAzSDIiLz48L3N2Zz4KICAgICAgICA8c3BhbiBjbGFzcz0iY2FydC1jb3VudCIgaWQ9ImNhcnRDb3VudCI+MDwvc3Bhbj4KICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9Imljb24tYnRuIG5hdi10b2dnbGUiIGlkPSJuYXZUb2dnbGUiIGFyaWEtbGFiZWw9Ik1lbnUiIGFyaWEtZXhwYW5kZWQ9ImZhbHNlIj4KICAgICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjgiPjxwYXRoIGQ9Ik0zIDZoMThNMyAxMmgxOE0zIDE4aDE4Ii8+PC9zdmc+CiAgICAgIDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvaGVhZGVyPgo8bWFpbiBjbGFzcz0icGFnZSI+CiAgPGRpdiBjbGFzcz0id3JhcCI+CiAgICA8bmF2IGNsYXNzPSJjcnVtYnMiPjxhIGhyZWY9Ii8iPkhvbWU8L2E+IDxzcGFuPi88L3NwYW4+IDxhIGhyZWY9Ii9zaG9wLmh0bWwiPlNob3A8L2E+IDxzcGFuPi88L3NwYW4+IFR1bWJsZWQgU3RvbmVzPC9uYXY+CiAgICA8ZGl2IGNsYXNzPSJwYWdlLWhlYWQiPgogICAgICA8aDE+VHVtYmxlZCBTdG9uZXM8L2gxPgogICAgICA8cD5IZWFsaW5nLCB3b3JyeSBhbmQgZGVjb3JhdGl2ZSB0dW1ibGVkIHN0b25lcy48L3A+CiAgICA8L2Rpdj4KICAgIDxkaXYgY2xhc3M9InByb2R1Y3QtZ3JpZCI+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L2lyYW5pLWZpcm96YS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL2lyYW5pLWZpcm96YS10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iSXJhbmkgRmlyb3phIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L2lyYW5pLWZpcm96YS10dW1ibGVkLXN0b25lcy5odG1sIj5JcmFuaSBGaXJvemEgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5Myw5OTk8c21hbGw+IC8gS2c8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTM5MDA1NDczIj5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L2Jsb29kc3RvbmUtdHVtYmxlZC1zdG9uZXMuaHRtbCIgY2xhc3M9ImNhcmQtbWVkaWEiPgogICAgPGltZyBzcmM9Ii9wcm9kdWN0cy9ibG9vZHN0b25lLXR1bWJsZWQtc3RvbmVzLTEud2VicCIgYWx0PSJCbG9vZHN0b25lIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L2Jsb29kc3RvbmUtdHVtYmxlZC1zdG9uZXMuaHRtbCI+Qmxvb2RzdG9uZSBUdW1ibGVkIFN0b25lczwvYT48L2gzPgogICAgPGRpdiBjbGFzcz0iY2FyZC1mb290Ij4KICAgICAgPHNwYW4gY2xhc3M9InByaWNlIj7igrkzLDk5OTxzbWFsbD4gLyBLZzwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5Mzg5Mjc1OTEiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QvZGFsbWF0aWFuLXR1bWJsZWQtc3RvbmVzLmh0bWwiIGNsYXNzPSJjYXJkLW1lZGlhIj4KICAgIDxpbWcgc3JjPSIvcHJvZHVjdHMvZGFsbWF0aWFuLXR1bWJsZWQtc3RvbmVzLTEud2VicCIgYWx0PSJEYWxtYXRpYW4gVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QvZGFsbWF0aWFuLXR1bWJsZWQtc3RvbmVzLmh0bWwiPkRhbG1hdGlhbiBUdW1ibGVkIFN0b25lczwvYT48L2gzPgogICAgPGRpdiBjbGFzcz0iY2FyZC1mb290Ij4KICAgICAgPHNwYW4gY2xhc3M9InByaWNlIj7igrkzLDk5OTxzbWFsbD4gLyBLZzwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5Mzg1MjMwNjIiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QvdmlvbGV0LXF1YXJ0ei10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL3Zpb2xldC1xdWFydHotdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IlZpb2xldCBRdWFydHogVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QvdmlvbGV0LXF1YXJ0ei10dW1ibGVkLXN0b25lcy5odG1sIj5WaW9sZXQgUXVhcnR6IFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTIsOTk5PHNtYWxsPiAvIEtnPC9zbWFsbD48L3NwYW4+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0bi1taW5pIiBkYXRhLWFkZD0iMjg1ODkzODUyMzQ4OCI+QWRkPC9idXR0b24+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC9hcnRpY2xlPjxhcnRpY2xlIGNsYXNzPSJjYXJkIj4KICA8YSBocmVmPSIvcHJvZHVjdC9zdW5zdG9uZS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL3N1bnN0b25lLXR1bWJsZWQtc3RvbmVzLTEud2VicCIgYWx0PSJTdW5zdG9uZSBUdW1ibGVkIFN0b25lcyIgbG9hZGluZz0ibGF6eSIgd2lkdGg9IjQ1MCIgaGVpZ2h0PSI0NTAiPgogIDwvYT4KICA8ZGl2IGNsYXNzPSJjYXJkLWJvZHkiPgogICAgPHNwYW4gY2xhc3M9ImNhcmQtY2F0Ij5UdW1ibGVkIFN0b25lczwvc3Bhbj4KICAgIDxoMz48YSBocmVmPSIvcHJvZHVjdC9zdW5zdG9uZS10dW1ibGVkLXN0b25lcy5odG1sIj5TdW5zdG9uZSBUdW1ibGVkIFN0b25lczwvYT48L2gzPgogICAgPGRpdiBjbGFzcz0iY2FyZC1mb290Ij4KICAgICAgPHNwYW4gY2xhc3M9InByaWNlIj7igrkyLDk5OTxzbWFsbD4gLyBLZzwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5Mzg1MjMyNDgiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QveWVsbG93LW1vb24tYWdhdGUtdHVtYmxlZC1zdG9uZXMuaHRtbCIgY2xhc3M9ImNhcmQtbWVkaWEiPgogICAgPGltZyBzcmM9Ii9wcm9kdWN0cy95ZWxsb3ctbW9vbi1hZ2F0ZS10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iWWVsbG93IE1vb24gQWdhdGUgVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QveWVsbG93LW1vb24tYWdhdGUtdHVtYmxlZC1zdG9uZXMuaHRtbCI+WWVsbG93IE1vb24gQWdhdGUgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5Miw5OTk8c21hbGw+IC8gS2c8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTM4NDU3MDYyIj5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L3N1bGVtYW5pLWhha2lrLXR1bWJsZWQtc3RvbmVzLmh0bWwiIGNsYXNzPSJjYXJkLW1lZGlhIj4KICAgIDxpbWcgc3JjPSIvcHJvZHVjdHMvc3VsZW1hbmktaGFraWstdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IlN1bGVtYW5pIEhha2lrIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L3N1bGVtYW5pLWhha2lrLXR1bWJsZWQtc3RvbmVzLmh0bWwiPlN1bGVtYW5pIEhha2lrIFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTIsMTAwPHNtYWxsPiAvIFBpZWNlPC9zbWFsbD48L3NwYW4+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0bi1taW5pIiBkYXRhLWFkZD0iMjg1ODk1NTY5NjE5MSI+QWRkPC9idXR0b24+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC9hcnRpY2xlPjxhcnRpY2xlIGNsYXNzPSJjYXJkIj4KICA8YSBocmVmPSIvcHJvZHVjdC9hbmdlbGl0ZS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL2FuZ2VsaXRlLXR1bWJsZWQtc3RvbmVzLTEud2VicCIgYWx0PSJBbmdlbGl0ZSBUdW1ibGVkIFN0b25lcyIgbG9hZGluZz0ibGF6eSIgd2lkdGg9IjQ1MCIgaGVpZ2h0PSI0NTAiPgogIDwvYT4KICA8ZGl2IGNsYXNzPSJjYXJkLWJvZHkiPgogICAgPHNwYW4gY2xhc3M9ImNhcmQtY2F0Ij5UdW1ibGVkIFN0b25lczwvc3Bhbj4KICAgIDxoMz48YSBocmVmPSIvcHJvZHVjdC9hbmdlbGl0ZS10dW1ibGVkLXN0b25lcy5odG1sIj5BbmdlbGl0ZSBUdW1ibGVkIFN0b25lczwvYT48L2gzPgogICAgPGRpdiBjbGFzcz0iY2FyZC1mb290Ij4KICAgICAgPHNwYW4gY2xhc3M9InByaWNlIj7igrkyLDEwMDxzbWFsbD4gLyBLZzwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5Mzg0NTcyODgiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QvbGFicmFkb3JpdGUtdHVtYmxlZC1zdG9uZXMuaHRtbCIgY2xhc3M9ImNhcmQtbWVkaWEiPgogICAgPGltZyBzcmM9Ii9wcm9kdWN0cy9sYWJyYWRvcml0ZS10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iTGFicmFkb3JpdGUgVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QvbGFicmFkb3JpdGUtdHVtYmxlZC1zdG9uZXMuaHRtbCI+TGFicmFkb3JpdGUgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5MiwxMDA8c21hbGw+IC8gS2c8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTM4NTIzODk3Ij5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L2NyeXN0YWwtaGVhbGluZy10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL2NyeXN0YWwtaGVhbGluZy10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iQ3J5c3RhbCBIZWFsaW5nIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L2NyeXN0YWwtaGVhbGluZy10dW1ibGVkLXN0b25lcy5odG1sIj5DcnlzdGFsIEhlYWxpbmcgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5MiwwMDA8c21hbGw+IC8gS2c8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTU1NzU0NjMzIj5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L2dyZWVuLWF2ZW50dXJpbmUtdHVtYmxlZC1zdG9uZXMuaHRtbCIgY2xhc3M9ImNhcmQtbWVkaWEiPgogICAgPGltZyBzcmM9Ii9wcm9kdWN0cy9ncmVlbi1hdmVudHVyaW5lLXR1bWJsZWQtc3RvbmVzLTEud2VicCIgYWx0PSJHcmVlbiBBdmVudHVyaW5lIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L2dyZWVuLWF2ZW50dXJpbmUtdHVtYmxlZC1zdG9uZXMuaHRtbCI+R3JlZW4gQXZlbnR1cmluZSBUdW1ibGVkIFN0b25lczwvYT48L2gzPgogICAgPGRpdiBjbGFzcz0iY2FyZC1mb290Ij4KICAgICAgPHNwYW4gY2xhc3M9InByaWNlIj7igrkxLDk5OTxzbWFsbD4gLyBLZzwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5Mzg0NTc2ODgiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QvZ3JlZW4tamFkZS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL2dyZWVuLWphZGUtdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IkdyZWVuIEphZGUgVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QvZ3JlZW4tamFkZS10dW1ibGVkLXN0b25lcy5odG1sIj5HcmVlbiBKYWRlIFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTEsOTk5PHNtYWxsPiAvIEtnPC9zbWFsbD48L3NwYW4+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0bi1taW5pIiBkYXRhLWFkZD0iMjg1ODkzODQ1NzU0OCI+QWRkPC9idXR0b24+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC9hcnRpY2xlPjxhcnRpY2xlIGNsYXNzPSJjYXJkIj4KICA8YSBocmVmPSIvcHJvZHVjdC90aWdlci1leWUtdHVtYmxlZC1zdG9uZXMuaHRtbCIgY2xhc3M9ImNhcmQtbWVkaWEiPgogICAgPGltZyBzcmM9Ii9wcm9kdWN0cy90aWdlci1leWUtdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IlRpZ2VyIEV5ZSBUdW1ibGVkIFN0b25lcyIgbG9hZGluZz0ibGF6eSIgd2lkdGg9IjQ1MCIgaGVpZ2h0PSI0NTAiPgogIDwvYT4KICA8ZGl2IGNsYXNzPSJjYXJkLWJvZHkiPgogICAgPHNwYW4gY2xhc3M9ImNhcmQtY2F0Ij5UdW1ibGVkIFN0b25lczwvc3Bhbj4KICAgIDxoMz48YSBocmVmPSIvcHJvZHVjdC90aWdlci1leWUtdHVtYmxlZC1zdG9uZXMuaHRtbCI+VGlnZXIgRXllIFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTEsODAwPHNtYWxsPiAvIEtnPC9zbWFsbD48L3NwYW4+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0bi1taW5pIiBkYXRhLWFkZD0iMjg1ODkzODQ1NzgzMCI+QWRkPC9idXR0b24+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC9hcnRpY2xlPjxhcnRpY2xlIGNsYXNzPSJjYXJkIj4KICA8YSBocmVmPSIvcHJvZHVjdC91bmFraXRlLXR1bWJsZWQtc3RvbmVzLmh0bWwiIGNsYXNzPSJjYXJkLW1lZGlhIj4KICAgIDxpbWcgc3JjPSIvcHJvZHVjdHMvdW5ha2l0ZS10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iVW5ha2l0ZSBUdW1ibGVkIFN0b25lcyIgbG9hZGluZz0ibGF6eSIgd2lkdGg9IjQ1MCIgaGVpZ2h0PSI0NTAiPgogIDwvYT4KICA8ZGl2IGNsYXNzPSJjYXJkLWJvZHkiPgogICAgPHNwYW4gY2xhc3M9ImNhcmQtY2F0Ij5UdW1ibGVkIFN0b25lczwvc3Bhbj4KICAgIDxoMz48YSBocmVmPSIvcHJvZHVjdC91bmFraXRlLXR1bWJsZWQtc3RvbmVzLmh0bWwiPlVuYWtpdGUgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5MSw4MDA8c21hbGw+IC8gS2c8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTM4NTIzOTYyIj5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L21vb25zdG9uZS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL21vb25zdG9uZS10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iTW9vbnN0b25lIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L21vb25zdG9uZS10dW1ibGVkLXN0b25lcy5odG1sIj5Nb29uc3RvbmUgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5MSw3MDA8c21hbGw+IC8gUGllY2U8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTM4NDU3OTkxIj5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L2FtZXRoeXN0LXR1bWJsZWQtc3RvbmVzLmh0bWwiIGNsYXNzPSJjYXJkLW1lZGlhIj4KICAgIDxpbWcgc3JjPSIvcHJvZHVjdHMvYW1ldGh5c3QtdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IkFtZXRoeXN0IFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L2FtZXRoeXN0LXR1bWJsZWQtc3RvbmVzLmh0bWwiPkFtZXRoeXN0IFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTEsNzAwPHNtYWxsPiAvIEtnPC9zbWFsbD48L3NwYW4+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0bi1taW5pIiBkYXRhLWFkZD0iMjg1ODkzODUyMzYxMiI+QWRkPC9idXR0b24+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC9hcnRpY2xlPjxhcnRpY2xlIGNsYXNzPSJjYXJkIj4KICA8YSBocmVmPSIvcHJvZHVjdC9yYWluYm93LWZsdW9yaXRlLXR1bWJsZWQtc3RvbmVzLmh0bWwiIGNsYXNzPSJjYXJkLW1lZGlhIj4KICAgIDxpbWcgc3JjPSIvcHJvZHVjdHMvcmFpbmJvdy1mbHVvcml0ZS10dW1ibGVkLXN0b25lcy0xLndlYnAiIGFsdD0iUmFpbmJvdyBGbHVvcml0ZSBUdW1ibGVkIFN0b25lcyIgbG9hZGluZz0ibGF6eSIgd2lkdGg9IjQ1MCIgaGVpZ2h0PSI0NTAiPgogIDwvYT4KICA8ZGl2IGNsYXNzPSJjYXJkLWJvZHkiPgogICAgPHNwYW4gY2xhc3M9ImNhcmQtY2F0Ij5UdW1ibGVkIFN0b25lczwvc3Bhbj4KICAgIDxoMz48YSBocmVmPSIvcHJvZHVjdC9yYWluYm93LWZsdW9yaXRlLXR1bWJsZWQtc3RvbmVzLmh0bWwiPlJhaW5ib3cgRmx1b3JpdGUgVHVtYmxlZCBTdG9uZXM8L2E+PC9oMz4KICAgIDxkaXYgY2xhc3M9ImNhcmQtZm9vdCI+CiAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+4oK5MSw1MDA8c21hbGw+IC8gS2c8L3NtYWxsPjwvc3Bhbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLW1pbmkiIGRhdGEtYWRkPSIyODU4OTM4NTIzMTczIj5BZGQ8L2J1dHRvbj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2FydGljbGU+PGFydGljbGUgY2xhc3M9ImNhcmQiPgogIDxhIGhyZWY9Ii9wcm9kdWN0L3JlZC1qYXNwZXItdHVtYmxlZC1zdG9uZXMuaHRtbCIgY2xhc3M9ImNhcmQtbWVkaWEiPgogICAgPGltZyBzcmM9Ii9wcm9kdWN0cy9yZWQtamFzcGVyLXR1bWJsZWQtc3RvbmVzLTEud2VicCIgYWx0PSJSZWQgSmFzcGVyIFR1bWJsZWQgU3RvbmVzIiBsb2FkaW5nPSJsYXp5IiB3aWR0aD0iNDUwIiBoZWlnaHQ9IjQ1MCI+CiAgPC9hPgogIDxkaXYgY2xhc3M9ImNhcmQtYm9keSI+CiAgICA8c3BhbiBjbGFzcz0iY2FyZC1jYXQiPlR1bWJsZWQgU3RvbmVzPC9zcGFuPgogICAgPGgzPjxhIGhyZWY9Ii9wcm9kdWN0L3JlZC1qYXNwZXItdHVtYmxlZC1zdG9uZXMuaHRtbCI+UmVkIEphc3BlciBUdW1ibGVkIFN0b25lczwvYT48L2gzPgogICAgPGRpdiBjbGFzcz0iY2FyZC1mb290Ij4KICAgICAgPHNwYW4gY2xhc3M9InByaWNlIj7igrkxLDMwMDxzbWFsbD4gLyBLZzwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5Mzg0NTc0MTIiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3Qvd29vZC1taW5pYXR1cmUtcHlyYW1pZC10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL3dvb2QtbWluaWF0dXJlLXB5cmFtaWQtdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9Ildvb2QgTWluaWF0dXJlIFB5cmFtaWQgVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3Qvd29vZC1taW5pYXR1cmUtcHlyYW1pZC10dW1ibGVkLXN0b25lcy5odG1sIj5Xb29kIE1pbmlhdHVyZSBQeXJhbWlkIFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTQ5OTxzbWFsbD4gLyBQaWVjZTwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5NTU3NTQ4MzAiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QvY3J5c3RhbC1oZWFydC1zaGFwZS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL2NyeXN0YWwtaGVhcnQtc2hhcGUtdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IkNyeXN0YWwgSGVhcnQgU2hhcGUgVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QvY3J5c3RhbC1oZWFydC1zaGFwZS10dW1ibGVkLXN0b25lcy5odG1sIj5DcnlzdGFsIEhlYXJ0IFNoYXBlIFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTM5OTxzbWFsbD4gLyBQaWVjZTwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5NTU3NTQ5NjIiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48YXJ0aWNsZSBjbGFzcz0iY2FyZCI+CiAgPGEgaHJlZj0iL3Byb2R1Y3QvY3J5c3RhbC13b3JyeS10dW1ibGVkLXN0b25lcy5odG1sIiBjbGFzcz0iY2FyZC1tZWRpYSI+CiAgICA8aW1nIHNyYz0iL3Byb2R1Y3RzL2NyeXN0YWwtd29ycnktdHVtYmxlZC1zdG9uZXMtMS53ZWJwIiBhbHQ9IkNyeXN0YWwgV29ycnkgVHVtYmxlZCBTdG9uZXMiIGxvYWRpbmc9ImxhenkiIHdpZHRoPSI0NTAiIGhlaWdodD0iNDUwIj4KICA8L2E+CiAgPGRpdiBjbGFzcz0iY2FyZC1ib2R5Ij4KICAgIDxzcGFuIGNsYXNzPSJjYXJkLWNhdCI+VHVtYmxlZCBTdG9uZXM8L3NwYW4+CiAgICA8aDM+PGEgaHJlZj0iL3Byb2R1Y3QvY3J5c3RhbC13b3JyeS10dW1ibGVkLXN0b25lcy5odG1sIj5DcnlzdGFsIFdvcnJ5IFR1bWJsZWQgU3RvbmVzPC9hPjwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3QiPgogICAgICA8c3BhbiBjbGFzcz0icHJpY2UiPuKCuTI1MDxzbWFsbD4gLyBQaWVjZTwvc21hbGw+PC9zcGFuPgogICAgICA8YnV0dG9uIGNsYXNzPSJidG4tbWluaSIgZGF0YS1hZGQ9IjI4NTg5NTU3NTQ3OTEiPkFkZDwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvYXJ0aWNsZT48L2Rpdj4KICA8L2Rpdj4KPC9tYWluPgo8Zm9vdGVyIGNsYXNzPSJzaXRlLWZvb3RlciIgaWQ9ImNvbnRhY3QiPgogIDxkaXYgY2xhc3M9IndyYXAgZm9vdGVyLWdyaWQiPgogICAgPGRpdj4KICAgICAgPGg0PlNoaXZhbSBDcnlzdGFsIEFnYXRlPC9oND4KICAgICAgPHA+Q3J5c3RhbCwgZ2Vtc3RvbmUgYW5kIGhlYWxpbmcgc3RvbmUgd2hvbGVzYWxlciBmcm9tIEtoYW1iaGF0IOKAlCBzdXBwbHlpbmcgYnJhY2VsZXRzLCB0cmVlcywgcGVuZGFudHMsIHNwaGVyZXMsIHNjdWxwdHVyZXMgYW5kIG1vcmUgYWNyb3NzIEluZGlhIHNpbmNlIDIwMjEuPC9wPgogICAgPC9kaXY+CiAgICA8ZGl2PgogICAgICA8aDQ+U2hvcDwvaDQ+CiAgICAgIDx1bD48bGk+PGEgaHJlZj0iL2NvbGxlY3Rpb24vaGFuZC1icmFjZWxldC5odG1sIj5CcmFjZWxldHM8L2E+PC9saT48bGk+PGEgaHJlZj0iL2NvbGxlY3Rpb24vY3J5c3RhbC10cmVlLmh0bWwiPkNyeXN0YWwgVHJlZXM8L2E+PC9saT48bGk+PGEgaHJlZj0iL2NvbGxlY3Rpb24vc3RvbmUtcGVuZGFudC5odG1sIj5QZW5kYW50czwvYT48L2xpPjxsaT48YSBocmVmPSIvY29sbGVjdGlvbi9mYW5jeS1qZXdlbHJ5Lmh0bWwiPkZhbmN5IEpld2VsbGVyeTwvYT48L2xpPjxsaT48YSBocmVmPSIvY29sbGVjdGlvbi9jcnlzdGFsLWJhbGwuaHRtbCI+Q3J5c3RhbCBCYWxsczwvYT48L2xpPjxsaT48YSBocmVmPSIvY29sbGVjdGlvbi9hbmdlbC1zY3VscHR1cmUuaHRtbCI+QW5nZWwgU2N1bHB0dXJlczwvYT48L2xpPjwvdWw+CiAgICA8L2Rpdj4KICAgIDxkaXY+CiAgICAgIDxoND5Db21wYW55PC9oND4KICAgICAgPHVsPgogICAgICAgIDxsaT48YSBocmVmPSIvYWJvdXQuaHRtbCI+QWJvdXQgdXM8L2E+PC9saT4KICAgICAgICA8bGk+PGEgaHJlZj0iLyNjb2xsZWN0aW9ucyI+QWxsIGNvbGxlY3Rpb25zPC9hPjwvbGk+CiAgICAgICAgPGxpPjxhIGhyZWY9Ii8jcmV2aWV3cyI+UmV2aWV3czwvYT48L2xpPgogICAgICAgIDxsaT48YSBocmVmPSIvI2ZhcSI+RkFRPC9hPjwvbGk+CiAgICAgICAgPGxpPjxhIGhyZWY9Ii9zaGlwcGluZy5odG1sIj5TaGlwcGluZyAmYW1wOyByZXR1cm5zPC9hPjwvbGk+CiAgICAgIDwvdWw+CiAgICA8L2Rpdj4KICAgIDxkaXY+CiAgICAgIDxoND5SZWFjaCB1czwvaDQ+CiAgICAgIDx1bD4KICAgICAgICA8bGk+RGhydXYgVGhha29yIChQcm9wcmlldG9yKTwvbGk+CiAgICAgICAgPGxpPktoYW1iaGF0LCBBbmFuZCwgR3VqYXJhdCDigJMgMzg4NjIwPC9saT4KICAgICAgICA8bGk+PGEgaHJlZj0iaHR0cHM6Ly93YS5tZS85MTk3MTIzNzc2OTMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj4rOTEgOTcxMjMgNzc2OTM8L2E+PC9saT4KICAgICAgICA8bGk+R1NUSU4gMjRLVUtQRDYwOTFRMVpUPC9saT4KICAgICAgICA8bGk+PGEgY2xhc3M9InNvY2lhbC1saW5rIiBocmVmPSJodHRwczovL3d3dy5pbnN0YWdyYW0uY29tL3NoaXZhbV9jcnlzdGFsX2FnYXRlLyIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiIGFyaWEtbGFiZWw9Ikluc3RhZ3JhbSI+PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjQiLz48Y2lyY2xlIGN4PSIxNy4yIiBjeT0iNi44IiByPSIxLjEiIGZpbGw9ImN1cnJlbnRDb2xvciIgc3Ryb2tlPSJub25lIi8+PC9zdmc+PHNwYW4+QHNoaXZhbV9jcnlzdGFsX2FnYXRlPC9zcGFuPjwvYT48L2xpPgogICAgICA8L3VsPgogICAgPC9kaXY+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0id3JhcCBmb290ZXItYm90dG9tIj4KICAgIDxzcGFuPsKpIDIwMjYgU2hpdmFtIENyeXN0YWwgQWdhdGUuIEFsbCByaWdodHMgcmVzZXJ2ZWQuPC9zcGFuPgogICAgPHNwYW4+T3JkZXJzIGFyZSBjb25maXJtZWQgb24gV2hhdHNBcHAuPC9zcGFuPgogIDwvZGl2Pgo8L2Zvb3Rlcj4KCjxkaXYgY2xhc3M9ImZsb2F0LWJhciIgYXJpYS1sYWJlbD0iQ29udGFjdCB1cyI+CiAgPGEgY2xhc3M9ImZsb2F0LWJ0biBmbG9hdC13YSIgaHJlZj0iaHR0cHM6Ly93YS5tZS85MTk3MTIzNzc2OTM/dGV4dD1IZWxsbyUyMFNoaXZhbSUyMENyeXN0YWwlMjBBZ2F0ZSUyQyUyMEklMjB3b3VsZCUyMGxpa2UlMjB0byUyMGVucXVpcmUlMjBhYm91dCUyMHlvdXIlMjBwcm9kdWN0cy4iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBhcmlhLWxhYmVsPSJDaGF0IG9uIFdoYXRzQXBwIj4KICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9ImN1cnJlbnRDb2xvciIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xMi4wNCAyQzYuNTggMiAyLjEzIDYuNDUgMi4xMyAxMS45MWMwIDEuNzUuNDYgMy40NSAxLjMyIDQuOTVMMiAyMmw1LjI1LTEuMzhhOS44NyA5Ljg3IDAgMDA0Ljc5IDEuMjJoLjAxYzUuNDYgMCA5LjkxLTQuNDUgOS45MS05LjkxIDAtMi42NS0xLjAzLTUuMTQtMi45LTcuMDFBOS44MiA5LjgyIDAgMDAxMi4wNCAyem0wIDE4LjE1aC0uMDFhOC4yIDguMiAwIDAxLTQuMTgtMS4xNWwtLjMtLjE4LTMuMTEuODIuODMtMy4wNC0uMi0uMzFhOC4xNyA4LjE3IDAgMDEtMS4yNS00LjM4YzAtNC41NCAzLjctOC4yNCA4LjI0LTguMjQgMi4yIDAgNC4yNy44NiA1LjgyIDIuNDJhOC4xOCA4LjE4IDAgMDEyLjQxIDUuODNjMCA0LjU0LTMuNyA4LjIzLTguMjUgOC4yM3ptNC41Mi02LjE2Yy0uMjUtLjEyLTEuNDctLjcyLTEuNjktLjgxLS4yMy0uMDgtLjM5LS4xMi0uNTYuMTMtLjE3LjI1LS42NC44MS0uNzkuOTctLjE0LjE3LS4yOS4xOS0uNTQuMDYtLjI1LS4xMi0xLjA1LS4zOS0xLjk5LTEuMjMtLjc0LS42Ni0xLjIzLTEuNDctMS4zOC0xLjcyLS4xNC0uMjUtLjAyLS4zOC4xMS0uNTEuMTEtLjExLjI1LS4yOS4zNy0uNDMuMTItLjE0LjE3LS4yNS4yNS0uNDEuMDgtLjE3LjA0LS4zMS0uMDItLjQzLS4wNi0uMTItLjU2LTEuMzQtLjc2LTEuODQtLjItLjQ4LS40MS0uNDItLjU2LS40M2gtLjQ4Yy0uMTcgMC0uNDMuMDYtLjY2LjMxLS4yMy4yNS0uODYuODUtLjg2IDIuMDcgMCAxLjIyLjg5IDIuNCAxLjAxIDIuNTYuMTIuMTcgMS43NSAyLjY3IDQuMjMgMy43NC41OS4yNiAxLjA1LjQxIDEuNDEuNTIuNTkuMTkgMS4xMy4xNiAxLjU2LjEuNDgtLjA3IDEuNDctLjYgMS42OC0xLjE4LjIxLS41OC4yMS0xLjA3LjE0LTEuMTgtLjA2LS4xMS0uMjItLjE3LS40Ny0uMjl6Ii8+PC9zdmc+PHNwYW4gY2xhc3M9ImZsb2F0LWxhYmVsIj5XaGF0c0FwcDwvc3Bhbj4KICA8L2E+CiAgPGEgY2xhc3M9ImZsb2F0LWJ0biBmbG9hdC1jYWxsIiBocmVmPSJ0ZWw6KzkxOTcxMjM3NzY5MyIgYXJpYS1sYWJlbD0iQ2FsbCB1cyI+CiAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSJjdXJyZW50Q29sb3IiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNNi42IDEwLjhjMS40IDIuOCAzLjggNS4xIDYuNiA2LjZsMi4yLTIuMmMuMy0uMy43LS40IDEtLjIgMS4xLjQgMi4zLjYgMy41LjYuNiAwIDEgLjQgMSAxVjIwYzAgLjYtLjQgMS0xIDFDMTAuNiAyMSAzIDEzLjQgMyA0YzAtLjYuNC0xIDEtMWgzLjVjLjYgMCAxIC40IDEgMSAwIDEuMi4yIDIuNC42IDMuNS4xLjQgMCAuOC0uMiAxbC0yLjMgMi4zeiIvPjwvc3ZnPjxzcGFuIGNsYXNzPSJmbG9hdC1sYWJlbCI+Q2FsbDwvc3Bhbj4KICA8L2E+CjwvZGl2Pgo8c2NyaXB0IHNyYz0iL2FwcC5qcyIgZGVmZXI+PC9zY3JpcHQ+CjwvYm9keT4KPC9odG1sPg==
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbled Stones — Shivam Crystal Agate</title>
+<meta name="description" content="Healing, worry and decorative tumbled stones. Buy tumbled stones wholesale from Shivam Crystal Agate, Khambhat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Tumbled Stones","description":"Healing, worry and decorative tumbled stones.","url":"https://shivamagate.pages.dev/collection/tumbled-stones.html"}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">SC</span>
+      <span class="brand-text"><strong>Shivam Crystal Agate</strong><small>Khambhat · Gujarat</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/#shop">Shop</a>
+      <a href="/#collections">Collections</a>
+      <a href="/about.html">About</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="cartBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <div class="wrap">
+    <nav class="crumbs"><a href="/">Home</a> <span>/</span> <a href="/shop.html">Shop</a> <span>/</span> Tumbled Stones</nav>
+    <div class="page-head">
+      <h1>Tumbled Stones</h1>
+      <p>Healing, worry and decorative tumbled stones.</p>
+    </div>
+    <div class="product-grid"><article class="card">
+  <a href="/product/irani-firoza-tumbled-stones.html" class="card-media">
+    <img src="/products/irani-firoza-tumbled-stones-1.webp" alt="Irani Firoza Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/irani-firoza-tumbled-stones.html">Irani Firoza Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹3,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858939005473">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/bloodstone-tumbled-stones.html" class="card-media">
+    <img src="/products/bloodstone-tumbled-stones-1.webp" alt="Bloodstone Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/bloodstone-tumbled-stones.html">Bloodstone Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹3,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938927591">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/dalmatian-tumbled-stones.html" class="card-media">
+    <img src="/products/dalmatian-tumbled-stones-1.webp" alt="Dalmatian Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/dalmatian-tumbled-stones.html">Dalmatian Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹3,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523062">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/violet-quartz-tumbled-stones.html" class="card-media">
+    <img src="/products/violet-quartz-tumbled-stones-1.webp" alt="Violet Quartz Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/violet-quartz-tumbled-stones.html">Violet Quartz Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523488">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/sunstone-tumbled-stones.html" class="card-media">
+    <img src="/products/sunstone-tumbled-stones-1.webp" alt="Sunstone Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/sunstone-tumbled-stones.html">Sunstone Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523248">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/yellow-moon-agate-tumbled-stones.html" class="card-media">
+    <img src="/products/yellow-moon-agate-tumbled-stones-1.webp" alt="Yellow Moon Agate Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/yellow-moon-agate-tumbled-stones.html">Yellow Moon Agate Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938457062">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/sulemani-hakik-tumbled-stones.html" class="card-media">
+    <img src="/products/sulemani-hakik-tumbled-stones-1.webp" alt="Sulemani Hakik Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/sulemani-hakik-tumbled-stones.html">Sulemani Hakik Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,100<small> / Piece</small></span>
+      <button class="btn-mini" data-add="2858955696191">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/angelite-tumbled-stones.html" class="card-media">
+    <img src="/products/angelite-tumbled-stones-1.webp" alt="Angelite Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/angelite-tumbled-stones.html">Angelite Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,100<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938457288">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/labradorite-tumbled-stones.html" class="card-media">
+    <img src="/products/labradorite-tumbled-stones-1.webp" alt="Labradorite Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/labradorite-tumbled-stones.html">Labradorite Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,100<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523897">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/crystal-healing-tumbled-stones.html" class="card-media">
+    <img src="/products/crystal-healing-tumbled-stones-1.webp" alt="Crystal Healing Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/crystal-healing-tumbled-stones.html">Crystal Healing Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹2,000<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858955754633">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/green-aventurine-tumbled-stones.html" class="card-media">
+    <img src="/products/green-aventurine-tumbled-stones-1.webp" alt="Green Aventurine Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/green-aventurine-tumbled-stones.html">Green Aventurine Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938457688">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/green-jade-tumbled-stones.html" class="card-media">
+    <img src="/products/green-jade-tumbled-stones-1.webp" alt="Green Jade Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/green-jade-tumbled-stones.html">Green Jade Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,999<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938457548">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/tiger-eye-tumbled-stones.html" class="card-media">
+    <img src="/products/tiger-eye-tumbled-stones-1.webp" alt="Tiger Eye Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/tiger-eye-tumbled-stones.html">Tiger Eye Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,800<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938457830">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/unakite-tumbled-stones.html" class="card-media">
+    <img src="/products/unakite-tumbled-stones-1.webp" alt="Unakite Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/unakite-tumbled-stones.html">Unakite Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,800<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523962">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/moonstone-tumbled-stones.html" class="card-media">
+    <img src="/products/moonstone-tumbled-stones-1.webp" alt="Moonstone Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/moonstone-tumbled-stones.html">Moonstone Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,700<small> / Piece</small></span>
+      <button class="btn-mini" data-add="2858938457991">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/amethyst-tumbled-stones.html" class="card-media">
+    <img src="/products/amethyst-tumbled-stones-1.webp" alt="Amethyst Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/amethyst-tumbled-stones.html">Amethyst Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,700<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523612">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/rainbow-fluorite-tumbled-stones.html" class="card-media">
+    <img src="/products/rainbow-fluorite-tumbled-stones-1.webp" alt="Rainbow Fluorite Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/rainbow-fluorite-tumbled-stones.html">Rainbow Fluorite Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,500<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938523173">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/red-jasper-tumbled-stones.html" class="card-media">
+    <img src="/products/red-jasper-tumbled-stones-1.webp" alt="Red Jasper Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/red-jasper-tumbled-stones.html">Red Jasper Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹1,300<small> / Kg</small></span>
+      <button class="btn-mini" data-add="2858938457412">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/wood-miniature-pyramid-tumbled-stones.html" class="card-media">
+    <img src="/products/wood-miniature-pyramid-tumbled-stones-1.webp" alt="Wood Miniature Pyramid Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/wood-miniature-pyramid-tumbled-stones.html">Wood Miniature Pyramid Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹499<small> / Piece</small></span>
+      <button class="btn-mini" data-add="2858955754830">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/crystal-heart-shape-tumbled-stones.html" class="card-media">
+    <img src="/products/crystal-heart-shape-tumbled-stones-1.webp" alt="Crystal Heart Shape Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/crystal-heart-shape-tumbled-stones.html">Crystal Heart Shape Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹399<small> / Piece</small></span>
+      <button class="btn-mini" data-add="2858955754962">Add</button>
+    </div>
+  </div>
+</article><article class="card">
+  <a href="/product/crystal-worry-tumbled-stones.html" class="card-media">
+    <img src="/products/crystal-worry-tumbled-stones-1.webp" alt="Crystal Worry Tumbled Stones" loading="lazy" width="450" height="450">
+  </a>
+  <div class="card-body">
+    <span class="card-cat">Tumbled Stones</span>
+    <h3><a href="/product/crystal-worry-tumbled-stones.html">Crystal Worry Tumbled Stones</a></h3>
+    <div class="card-foot">
+      <span class="price">₹250<small> / Piece</small></span>
+      <button class="btn-mini" data-add="2858955754791">Add</button>
+    </div>
+  </div>
+</article></div>
+  </div>
+</main>
+<footer class="site-footer" id="contact">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>Shivam Crystal Agate</h4>
+      <p>Crystal, gemstone and healing stone wholesaler from Khambhat — supplying bracelets, trees, pendants, spheres, sculptures and more across India since 2021.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul><li><a href="/collection/hand-bracelet.html">Bracelets</a></li><li><a href="/collection/crystal-tree.html">Crystal Trees</a></li><li><a href="/collection/stone-pendant.html">Pendants</a></li><li><a href="/collection/fancy-jewelry.html">Fancy Jewellery</a></li><li><a href="/collection/crystal-ball.html">Crystal Balls</a></li><li><a href="/collection/angel-sculpture.html">Angel Sculptures</a></li></ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="/about.html">About us</a></li>
+        <li><a href="/#collections">All collections</a></li>
+        <li><a href="/#reviews">Reviews</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/shipping.html">Shipping &amp; returns</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reach us</h4>
+      <ul>
+        <li>Dhruv Thakor (Proprietor)</li>
+        <li>Khambhat, Anand, Gujarat – 388620</li>
+        <li><a href="https://wa.me/919712377693" target="_blank" rel="noopener">+91 97123 77693</a></li>
+        <li>GSTIN 24KUKPD6091Q1ZT</li>
+        <li><a class="social-link" href="https://www.instagram.com/shivam_crystal_agate/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg><span>@shivam_crystal_agate</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Shivam Crystal Agate. All rights reserved.</span>
+    <span>Orders are confirmed on WhatsApp.</span>
+  </div>
+</footer>
+
+<div class="float-bar" aria-label="Contact us">
+  <a class="float-btn float-wa" href="https://wa.me/919712377693?text=Hello%20Shivam%20Crystal%20Agate%2C%20I%20would%20like%20to%20enquire%20about%20your%20products." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.17 8.17 0 01-1.25-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg><span class="float-label">WhatsApp</span>
+  </a>
+  <a class="float-btn float-call" href="tel:+919712377693" aria-label="Call us">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.3 2.3z"/></svg><span class="float-label">Call</span>
+  </a>
+</div>
+<script src="/app.js" defer></script>
+</body>
+</html>
